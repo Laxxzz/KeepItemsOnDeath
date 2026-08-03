@@ -1,1 +1,4 @@
 *.zip
+
+# Runtime state written by the mod next to main.lua
+enabled.state
