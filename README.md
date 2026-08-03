@@ -13,9 +13,9 @@ without touching files.
 
 ## How it works
 
-Dragonwilds already implements keep-inventory-on-death internally — it ships as a difficulty
-setting called `KeepInventoryOnDeath`. The catch is that the game gates which settings are
-offered in the UI, so on a Normal or Hard world the toggle is never shown to you.
+Dragonwilds already knows how to let you keep your inventory when you die — it exists as one of
+the game's own difficulty settings. The catch is that the game decides which of those settings
+are offered in the menus, and on a Normal or Hard world this one is simply never shown to you.
 
 This mod turns that existing setting on. It does not add a new death system, patch game files,
 or replace any assets — which is why it is small, and why it should survive minor patches.
@@ -78,13 +78,13 @@ restores the game's stock death behaviour immediately.
   graves matching your own character, never another player's.
 - **Turning it off mid-session** restores the values the game shipped with, which the mod records
   before changing anything.
-- Built and verified against `CL-230700`. It reads the setting's identity from the game's own
-  data asset rather than hardcoding it, so a patch that renames things internally is more likely
-  to make the mod inert than to make it misbehave — but after any large patch, check that it
-  still works before trusting it with a long run.
+- Built and verified against `CL-230700`. It looks the setting up from the game itself rather
+  than assuming anything about it, so a patch that reorganises things internally is more likely
+  to make the mod quietly do nothing than to make it misbehave — but after any large patch, check
+  that it still works before trusting it with a long run.
 - Logs to `...\ue4ss\UE4SS.log`, prefixed `[KeepItemsOnDeath]`, if you need to see what it did.
 
 ## Credits
 
-Built with a reflection-dump toolchain against the game's own UObject data — every API name used
-is verified against the shipping build rather than guessed.
+Built against the shipping game build rather than guesswork — everything the mod touches was
+checked against the client it runs on.
