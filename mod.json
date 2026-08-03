@@ -1,0 +1,11 @@
+{
+    "name":  "KeepItemsOnDeath",
+    "description":  "Keep 100% of your inventory on death. Enables the game's native KeepInventoryOnDeath difficulty setting, with an in-game toggle in Settings > Gameplay.",
+    "version":  "1.0.0",
+    "builtAgainst":  {
+                         "changelist":  "230700",
+                         "engine":  "5.6.1.0",
+                         "product":  "++dominion+staging-CL-230700"
+                     },
+    "created":  "2026-08-02"
+}
